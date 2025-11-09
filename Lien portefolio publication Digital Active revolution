@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digital Active Revolution – Liens</title>
+  <meta name="description" content="Tous les liens utiles de Digital Active Revolution – Sionohmair Insight." />
+  <meta property="og:title" content="Digital Active Revolution – Liens" />
+  <meta property="og:description" content="Accès rapide : Google Docs, Portfolio, LinkedIn, Contact." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <style>
+    :root{
+      --bg:#0a0a0a; /* noir mat */
+      --card:#111318; /* carte sombre */
+      --text:#f5f7fb; /* texte clair */
+      --muted:#9aa4b2; /* texte secondaire */
+      --blue:#1A8FFF; /* bleu clarté */
+      --red:#E53935; /* rouge énergie */
+      --ring: rgba(26,143,255,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;display:flex;min-height:100%;background: radial-gradient(1200px 1200px at 110% -10%, rgba(26,143,255,.12), transparent 60%),radial-gradient(900px 900px at -10% 110%, rgba(229,57,53,.10), transparent 60%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji"}
+    .wrap{max-width:740px;width:100%;margin:0 auto;padding:40px 20px;position:relative}
+    header{display:flex;gap:16px;align-items:center;justify-content:flex-start;margin-bottom:18px}
+    .logo{width:56px;height:56px;border-radius:14px;position:relative;overflow:hidden;background:linear-gradient(135deg,#111,#1a1d24)}
+    .logo::before{content:"";position:absolute;inset:-35%;border-radius:50%;background: radial-gradient(circle at 40% 40%, rgba(26,143,255,.8), rgba(26,143,255,.25) 48%, transparent 52%);filter: blur(2px);transform: rotate(10deg)}
+    .brand h1{margin:0;font-size:1.35rem;letter-spacing:.2px}
+    .brand p{margin:2px 0 0;color:var(--muted);font-size:.95rem}
+    .intro{background:linear-gradient(180deg, rgba(255,255,255,.02), transparent);border:1px solid rgba(255,255,255,.06);border-radius:18px;padding:18px;margin:12px 0 22px}
+    .intro strong{color:#fff}
+    .links{display:grid;gap:12px}
+    .btn{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid rgba(255,255,255,.08);padding:16px;border-radius:16px;text-decoration:none;color:var(--text);transition: transform .15s ease, border-color .2s ease, box-shadow .2s ease;position:relative;overflow:hidden}
+    .btn:hover{transform: translateY(-2px);border-color:var(--ring);box-shadow:0 8px 24px rgba(0,0,0,.35),0 0 0 8px var(--ring)}
+    .btn .tag{margin-left:auto;font-size:.78rem;color:var(--muted);opacity:.9}
+    .btn .emoji{font-size:1.2rem;opacity:.95}
+    .btn.primary{background:linear-gradient(180deg, rgba(26,143,255,.12), rgba(26,143,255,.04));border-color:rgba(26,143,255,.45)}
+    .btn.accent{background:linear-gradient(180deg, rgba(229,57,53,.12), rgba(229,57,53,.04));border-color:rgba(229,57,53,.38)}
+    .note{color:var(--muted);font-size:.92rem;margin-top:14px}
+    footer{margin:30px 0 10px;color:var(--muted);font-size:.9rem;display:flex;gap:10px;flex-wrap:wrap}
+    footer a{color:var(--blue);text-decoration:none}
+    .hero{position:relative;border-radius:22px;overflow:hidden;margin:16px 0 22px;background: radial-gradient(650px 450px at 20% 20%, rgba(26,143,255,.12), transparent 60%),radial-gradient(600px 420px at 80% 70%, rgba(229,57,53,.10), transparent 65%),linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.00));border:1px solid rgba(255,255,255,.08)}
+    .hero .canvas{aspect-ratio:16/9;width:100%;display:block}
+    .spin{animation:spin 32s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:.78rem;color:#fff;background:linear-gradient(90deg, var(--blue), var(--red));opacity:.95}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo" aria-hidden="true"></div>
+      <div class="brand">
+        <h1>Digital Active Revolution</h1>
+        <p>Sionohmair Insight · Liens utiles</p>
+      </div>
+    </header><section class="hero" aria-label="Sionohmair spiral">
+  <svg class="canvas" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+    <title id="t">Spirale Sionohmair – induction spiralo‑exponentielle</title>
+    <desc id="d">Spirale logarithmique bi‑ton qui tourne lentement, symbolisant Ei = SI &lt; 1.</desc>
+    <defs>
+      <radialGradient id="g1" cx="50%" cy="50%" r="60%">
+        <stop offset="0%" stop-color="#1A8FFF" stop-opacity=".9"/>
+        <stop offset="60%" stop-color="#1A8FFF" stop-opacity=".08"/>
+        <stop offset="100%" stop-color="#1A8FFF" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="g2" cx="50%" cy="50%" r="60%">
+        <stop offset="0%" stop-color="#E53935" stop-opacity=".85"/>
+        <stop offset="60%" stop-color="#E53935" stop-opacity=".08"/>
+        <stop offset="100%" stop-color="#E53935" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter>
+    </defs>
+    <rect width="1200" height="675" fill="url(#g1)" opacity=".3"/>
+    <rect width="1200" height="675" fill="url(#g2)" opacity=".25"/>
+    <g transform="translate(600,337.5)">
+      <g class="spin">
+        <path d="M0 0 m 0 -6 c 40 -8, 80 -8, 120 0 c 100 24, 160 70, 200 130 c 70 110, 60 220, 0 320 c -80 130, -220 190, -380 150 c -170 -40, -270 -170, -300 -320 c -30 -150, 10 -290, 120 -390" fill="none" stroke="#1A8FFF" stroke-opacity=".9" stroke-width="2.2" filter="url(#soft)"/>
+        <path d="M0 0 m 0 6 c -40 8, -80 8, -120 0 c -100 -24, -160 -70, -200 -130 c -70 -110, -60 -220, 0 -320 c 80 -130, 220 -190, 380 -150 c 170 40, 270 170, 300 320 c 30 150, -10 290, -120 390" fill="none" stroke="#E53935" stroke-opacity=".85" stroke-width="1.8" filter="url(#soft)"/>
+      </g>
+    </g>
+    <circle cx="600" cy="337.5" r="6" fill="#fff" opacity=".9"/>
+    <text x="50%" y="92%" text-anchor="middle" fill="#ffffff" opacity=".9" font-size="18" style="letter-spacing:.4px">Eᵢ = SI < 1 · Induction spiralo‑exponentielle</text>
+  </svg>
+</section>
+
+<div class="intro">
+  <span class="badge">Sionohmair Insight</span>
+  <p style="margin:10px 0 0"><strong>Je ne design pas. Je trace.</strong> L’image ne s’additionne pas, <strong>elle s’accorde</strong>. Design inductif & stratégies visuelles — <strong>loi Eᵢ = SI < 1</strong>.</p>
+</div>
+
+<nav class="links" aria-label="Liens principaux">
+  <a class="btn primary" href="https://docs.google.com/document/d/TON-LIEN-GOOGLE-DOCS" target="_blank" rel="noopener">
+    <span class="emoji">📄</span>
+    <span><strong>Google Docs</strong> — Portefolio (aperçu)</span>
+    <span class="tag">Lien cliquable</span>
+  </a>
+
+  <a class="btn" href="https://TON-LIEN-PORTFOLIO" target="_blank" rel="noopener">
+    <span class="emoji">🧭</span>
+    <span><strong>Portfolio</strong> — Design inductif (spiralo‑exponentiel)</span>
+    <span class="tag">Projets</span>
+  </a>
+
+  <a class="btn accent" href="https://www.linkedin.com/in/TON-LIEN-LINKEDIN" target="_blank" rel="noopener">
+    <span class="emoji">💼</span>
+    <span><strong>LinkedIn</strong> — Digital Active Revolution</span>
+    <span class="tag">Réseau</span>
+  </a>
+
+  <a class="btn" href="mailto:contact@digital-active-revolution.example?subject=Contact%20via%20Instagram">
+    <span class="emoji">✉️</span>
+    <span><strong>Contact</strong> — Email direct</span>
+    <span class="tag">Réponse 24h</span>
+  </a>
+</nav>
+
+<p class="note">Mets <strong>un seul lien</strong> dans ta bio Instagram (cette page). Dans tes posts, écris « Lien en bio ». Les liens en légende ne sont pas cliquables par design.</p>
+
+<footer>
+  <span>© Digital Active Revolution</span><span>·</span>
+  <a href="#" onclick="navigator.clipboard.writeText(location.href);this.textContent='Lien copié';return false;">Copier l’URL</a>
+  <span>·</span>
+  <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Haut de page</a>
+</footer>
+
+  </div>
+</body>
+</html>
